@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/encontrados/layout,_N_T_/encontrados/nuevo/layout,_N_T_/encontrados/nuevo/page,_N_T_/encontrados/nuevo"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/encontrados/nuevo/__PAGE__",
+    "/encontrados/nuevo",
+    "/encontrados",
+    "/_index",
+    "/_head"
+  ]
+}
